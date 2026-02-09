@@ -11,6 +11,16 @@ export default function Cv(){
                         <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
                     </div>
                     <div className="flex flex-col">
+                        <div className="text-xl">Bachelor&apos;s Degree in Engineering</div>
+                        <div className="mb-2">UNL-FICH 2020/...</div>
+                    </div>
+                </div>
+                <div className="flex flex-row align-center">
+                    <div className="flex relative justify-center align-center mr-8">
+                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
+                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
+                    </div>
+                    <div className="flex flex-col">
                         <div className="text-xl">Web Development</div>
                         <div className="mb-2">CoderHouse 09/2022</div>
                     </div>
@@ -45,16 +55,6 @@ export default function Cv(){
                         <div className="mb-2">CoderHouse 05/2023</div>
                     </div>
                 </div>
-                <div className="flex flex-row align-center">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">Bachelor&apos;s Degree in Engineering</div>
-                        <div className="mb-2">UNL-FICH 2020/...</div>
-                    </div>
-                </div>
                 <div className="flex flex-row align-center mb-6">
                     <div className="flex relative justify-center align-center mr-8">
                         <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
@@ -75,7 +75,7 @@ export default function Cv(){
                     <li>
                         <div className="flex flex-col">
                             <div className="text-xl">English</div>
-                            <div className="mb-2">B2</div>
+                            <div className="mb-2">Fluent</div>
                         </div>
                     </li>
                     <li>
@@ -109,10 +109,10 @@ export default function Cv(){
                         TailwindCSS
                     </li>
                     <li>
-                        SASS
+                        Python
                     </li>
                     <li>
-                        HTML
+                        Next JS
                     </li>
                     <li>
                         React
@@ -133,7 +133,7 @@ export default function Cv(){
                         Mongo DB
                     </li>
                     <li>
-                        GitHub
+                        Phaser
                     </li>
                 </ul>
             </div>
