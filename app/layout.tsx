@@ -48,9 +48,9 @@ export default function RootLayout({
                 <div className="ml-5">+54-3482-644200</div>
               </div>
               <div className="flex flex-row justify-evenly py-4 border-zinc-700">
-                <a href="https://www.linkedin.com/in/facundo-furlan/" target="_blanc"><img className="w-8" src="/linkedin.svg" alt="" /></a>
-                <a href="https://github.com/NeroWork" target="_blanc"><img className="w-8" src="/github.svg" alt="" /></a>
-                <a href="https://t.me/FurlanFacundo" target="_blanc"><img className="w-8" src="/telegram.svg" alt="" /></a>
+                <a href="https://www.linkedin.com/in/facundo-furlan/" target="_blank"><img className="w-8" src="/linkedin.svg" alt="" /></a>
+                <a href="https://github.com/FacundoFurlan" target="_blank"><img className="w-8" src="/github.svg" alt="" /></a>
+                <a href="https://t.me/FurlanFacundo" target="_blank"><img className="w-8" src="/telegram.svg" alt="" /></a>
               </div>
             </div>
           </div>
