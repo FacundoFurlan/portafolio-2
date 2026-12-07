@@ -1,7 +1,10 @@
+import Translate from "./_components/translate";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import NavBarPerso from "./navbar";
+import Sidebar from "./_components/sidebar";
+import CursorGlow from "./_components/cursor-glow";
 
 
 const geistSans = localFont({
@@ -28,34 +31,18 @@ export default function RootLayout({
 
   return (
     
-    <html lang="en">
+    <html lang="en" data-theme="dark" className="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem('portfolio-theme');if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');var l=localStorage.getItem('portfolio-language');document.documentElement.lang=l==='es'?'es':'en'}catch(e){}})();` }} />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased xl:flex`}
       >
+        <a href="#main-content" className="skip-link"><Translate text={"Skip to content"} /></a>
+        <CursorGlow />
         <NavBarPerso></NavBarPerso>
-        <nav className="hidden xl:grid grid grid-rows-2 h-[100vh] fixed min-w-[25vw] overflow-auto bg-zinc-900">
-          <div className="flex flex-col self-start mt-6 mx-6">
-            <a href="/" className="mb-2 hover:bg-zinc-800 p-3 rounded text-xl">This is me</a>
-            <a href="/proyects" className="mb-2 hover:bg-zinc-800 p-3 rounded text-xl">Projects</a>
-            <a href="/cv" className="mb-4 hover:bg-zinc-800 p-3 rounded text-xl">CV</a>
-          </div>
-          <div className="flex flex-col self-end m-6">
-            <div className="flex flex-col ml-3 mr-2 justify-evenly rounded bg-zinc-800 p-1">
-              <div className="p-2">
-                <div>📫​ Email</div>
-                <div className="ml-5">facundofurlan7@gmail.com</div>
-                <div>📱​​ Work Number</div>
-                <div className="ml-5">+54-3482-644200</div>
-              </div>
-              <div className="flex flex-row justify-evenly py-4 border-zinc-700">
-                <a href="https://www.linkedin.com/in/facundo-furlan/" target="_blank"><img className="w-8" src="/linkedin.svg" alt="" /></a>
-                <a href="https://github.com/FacundoFurlan" target="_blank"><img className="w-8" src="/github.svg" alt="" /></a>
-                <a href="https://t.me/FurlanFacundo" target="_blank"><img className="w-8" src="/telegram.svg" alt="" /></a>
-              </div>
-            </div>
-          </div>
-        </nav>
-        {children}
+        <Sidebar />
+        <main id="main-content" className="min-w-0 w-full xl:ml-[25%] xl:w-[75%]" tabIndex={-1}>{children}</main>
       </body>
     </html>
   );

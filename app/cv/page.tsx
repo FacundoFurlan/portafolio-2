@@ -1,142 +1,51 @@
-export default function Cv(){
-    return(
-        <div className="pt-10 flex flex-col justify-center align-center bg-zinc-800 xl:ml-[25%] min-h-[100vh] w-full">
-            <div className="flex flex-col justify-center mx-10">
-                <div className="text-3xl mb-4">Profile ⭐</div>
-                <div className="mb-6">Software Engineering & Game Dev student seeking Web or Game Development roles. Proficient in TypeScript, Next.js, Unity, Mongoose, and Firebase, with a focus on interactive systems and scalable logic.</div>
-                <div className="text-3xl mb-4">Education 📚​</div>
-                <div className="flex flex-row align-center">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">Bachelor&apos;s Degree in Engineering</div>
-                        <div className="mb-2">UNL-FICH 2020/...</div>
-                    </div>
-                </div>
-                <div className="flex flex-row align-center">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">Web Development</div>
-                        <div className="mb-2">CoderHouse 09/2022</div>
-                    </div>
-                </div>
-                <div className="flex flex-row align-center">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">JavaScript</div>
-                        <div className="mb-2">CoderHouse 12/2022 TOP-10!</div>
-                    </div>
-                </div>
-                <div className="flex flex-row align-center">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">React</div>
-                        <div className="mb-2">CoderHouse 02/2023</div>
-                    </div>
-                </div>
-                <div className="flex flex-row align-center">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                        <span className="bg-red-400 absolute mt-1 top-0 left-[50%] min-w-[2px] min-h-full block translate-x-[7px]"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">Back End</div>
-                        <div className="mb-2">CoderHouse 05/2023</div>
-                    </div>
-                </div>
-                <div className="flex flex-row align-center mb-6">
-                    <div className="flex relative justify-center align-center mr-8">
-                        <span className="block absolute mt-1 top-0 left-[50%] bg-red-400 min-w-4 min-h-4 rounded-full"></span>
-                    </div>
-                    <div className="flex flex-col">
-                        <div className="text-xl">Bachelor&apos;s Degree in Video Game Production and Digital Entertainment</div>
-                        <div className="mb-2">UNRaf 2023/2027</div>
-                    </div>
-                </div>
-                <div className="text-3xl mb-4">Languages 🙊​​</div>
-                <ul className="list-disc ml-8 mb-6">
-                    <li>
-                        <div className="flex flex-col">
-                            <div className="text-xl">Spanish</div>
-                            <div className="mb-2">Native Speaker</div>
-                        </div>
-                    </li>
-                    <li>
-                        <div className="flex flex-col">
-                            <div className="text-xl">English</div>
-                            <div className="mb-2">Fluent</div>
-                        </div>
-                    </li>
-                    <li>
-                        <div className="flex flex-col">
-                            <div className="text-xl">Italian</div>
-                            <div className="mb-2">A2</div>
-                        </div>
-                    </li>
-                </ul>
-                <div className="text-3xl mb-4">Technologies 🚀​​​</div>
-                <ul className="ml-8 list-disc columns-2 xl:columns-4 mb-6">
-                    <li>
-                        JavaScript
-                    </li>
-                    <li>
-                        C++
-                    </li>
-                    <li>
-                        TypeScript
-                    </li>
-                    <li>
-                        C#
-                    </li>
-                    <li>
-                        CSS
-                    </li>
-                    <li>
-                        BootsTrap
-                    </li>
-                    <li>
-                        TailwindCSS
-                    </li>
-                    <li>
-                        Python
-                    </li>
-                    <li>
-                        Next JS
-                    </li>
-                    <li>
-                        React
-                    </li>
-                    <li>
-                        Git
-                    </li>
-                    <li>
-                        Node.JS
-                    </li>
-                    <li>
-                        My SQL
-                    </li>
-                    <li>
-                        FireBase
-                    </li>
-                    <li>
-                        Mongo DB
-                    </li>
-                    <li>
-                        Phaser
-                    </li>
-                </ul>
-            </div>
+import Translate from "../_components/translate";
+import BackToTop from "../_components/back-to-top";
+
+const courses = [
+  { name: "Web Development", date: "SEP 2022" },
+  { name: "JavaScript", date: "DEC 2022" },
+  { name: "React", date: "FEB 2023" },
+  { name: "Back End", date: "MAY 2023" },
+];
+
+const skills = [
+  { label: "01 / CURRENT FOCUS", title: "Game development", items: ["Unity", "Godot"] },
+  { label: "02 / ALSO WORKING WITH", title: "Creative & software", items: ["C#", "C++", "TypeScript", "Phaser", "Blender", "Python"] },
+  { label: "03 / WEB & DATA", title: "Web development", items: ["JavaScript", "React", "Next.js", "Node.js", "CSS", "Tailwind CSS", "Bootstrap", "Firebase", "MongoDB", "MySQL", "Git"] },
+];
+
+export default function Cv() {
+  return (
+    <div className="portfolio-home cv-page">
+      <header className="projects-header cv-header">
+        <p className="section-kicker"><Translate text={"THE PROFILE / 03"} /></p>
+        <h1><Translate text={"Experience"} /><span>.</span></h1>
+        <p><Translate text={"Education, training, technologies and languages."} /></p>
+        <div className="projects-jump"><a href="#education"><Translate text={"Education"} /> <span>↓</span></a><a href="#technologies"><Translate text={"Technologies"} /> <span>↓</span></a><a href="#languages"><Translate text={"Languages"} /> <span>↓</span></a></div>
+      </header>
+
+      <section id="education" className="cv-section" aria-labelledby="education-heading">
+        <div className="section-heading"><div><p className="section-kicker"><Translate text={"01 / BACKGROUND"} /></p><h2 id="education-heading"><Translate text={"Education"} /><span>.</span></h2></div></div>
+        <div className="cv-education">
+          <article className="education-card"><div className="education-meta"><span>UNRAF</span><span><Translate text={"2023 – PRESENT"} /></span></div><h3><Translate text={"Bachelor's Degree in Video Game Production and Digital Entertainment"} /></h3><p><Translate text={"Nearing completion"} /></p></article>
+          <article className="education-card"><div className="education-meta"><span>UNRAF</span><span>2023 – 2026</span></div><h3><Translate text={"University Technician in Video Game Development and Interactive Narrative"} /></h3><p><Translate text={"Completed"} /></p></article>
+          <article className="education-card"><div className="education-meta"><span>UNL-FICH</span><span><Translate text={"STARTED 2020"} /></span></div><h3><Translate text={"Software Engineering"} /></h3><p><Translate text={"On hold"} /></p></article>
         </div>
-    )
+        <div className="cv-courses"><div><p className="section-kicker"><Translate text={"CONTINUING EDUCATION"} /></p><h3><Translate text={"CoderHouse courses"} /></h3></div><ul>{courses.map(course => <li key={course.name}><span><Translate text={course.name} /></span><span>{course.date}</span></li>)}</ul></div>
+      </section>
+
+      <section id="technologies" className="cv-section" aria-labelledby="technologies-heading">
+        <div className="section-heading"><div><p className="section-kicker"><Translate text={"02 / TOOLKIT"} /></p><h2 id="technologies-heading"><Translate text={"Technologies"} /><span>.</span></h2></div></div>
+        <div className="skills-grid">{skills.map(group => <article className="skill-group" key={group.title}><span><Translate text={group.label} /></span><h3><Translate text={group.title} /></h3><ul>{group.items.map(item => <li key={item}>{item}</li>)}</ul></article>)}</div>
+      </section>
+
+      <section id="languages" className="cv-section" aria-labelledby="languages-heading">
+        <div className="section-heading"><div><p className="section-kicker"><Translate text={"03 / COMMUNICATION"} /></p><h2 id="languages-heading"><Translate text={"Languages"} /><span>.</span></h2></div></div>
+        <ul className="cv-languages"><li><span><Translate text={"Spanish"} /></span><span><Translate text={"Native"} /></span></li><li><span><Translate text={"English"} /></span><span><Translate text={"Fluent"} /></span></li><li><span><Translate text={"Italian"} /></span><span>A2</span></li></ul>
+      </section>
+
+      <BackToTop />
+      <footer className="home-footer projects-footer"><span>© {new Date().getFullYear()} FACUNDO FURLAN</span><a href="/"><Translate text={"BACK TO HOME ↑"} /></a></footer>
+    </div>
+  );
 }
