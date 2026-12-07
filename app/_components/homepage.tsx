@@ -36,7 +36,7 @@ export default function HomePage() {
         </div>
         <div className="about-copy">
           <p><Translate text={"I'm Facundo, a developer with a passion for games and interactive experiences. I enjoy bringing ideas to life through code, whether that means building a game, a web application, or a desktop tool."} /></p>
-          <p><Translate text={"I'm nearing the completion of my degree in Video Game Production and Digital Entertainment, while my Software Engineering studies are currently on hold. I'm looking for a full-time opportunity where I can contribute, learn, and keep building."} /></p>
+          <p><Translate text={"I'm nearing the completion of my degree in Video Game Production and Digital Entertainment, while continuing to develop my skills in Software Engineering. I'm looking for a full-time opportunity where I can contribute, learn, and keep building."} /></p>
           <div className="about-details"><span><Translate text={"FOCUSED ON GAMES"} /></span><span><Translate text={"SPANISH & ENGLISH"} /></span><span><Translate text={"REMOTE & ON-SITE"} /></span></div>
         </div>
       </section>
