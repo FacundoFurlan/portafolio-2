@@ -12,6 +12,10 @@ export default function BackToTop() {
       setVisible(window.scrollY > 300);
       const footer = document.querySelector(".home-footer");
       if (buttonRef.current && footer) {
+        if (window.matchMedia("(max-width: 760px)").matches) {
+          buttonRef.current.style.removeProperty("--footer-clearance");
+          return;
+        }
         const clearance = Math.max(0, window.innerHeight - footer.getBoundingClientRect().top + 16);
         buttonRef.current.style.setProperty("--footer-clearance", `${clearance}px`);
       }
